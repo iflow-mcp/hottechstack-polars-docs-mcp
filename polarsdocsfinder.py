@@ -497,9 +497,8 @@ def list_all_modern_data_stacks():
     return ["DuckDB", "Polars", "Daft", "Hudi", "Iceberg", "Delta Lake", "Apache Arrow", "Apache Parquet", "Xorq"]
 
 
-if __name__ == "__main__":
-    import argparse
-
+def main():
+    """Main entry point for the MCP server."""
     parser = argparse.ArgumentParser(description="Polars MCP Server with FastMCP")
     parser.add_argument(
         "--transport",
@@ -551,3 +550,7 @@ if __name__ == "__main__":
             host=args.host,
             port=args.port
         )
+
+
+if __name__ == "__main__":
+    main()

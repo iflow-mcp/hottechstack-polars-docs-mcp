@@ -1,5 +1,5 @@
 [project]
-name = "polars-docs-mcp"
+name = "iflow-mcp_hottechstack-polars-docs-mcp"
 version = "0.1.0"
 description =  "A FastMCP tool to search and retrieve Polars API documentation."
 readme = "README.md"
@@ -18,6 +18,9 @@ dependencies = [
     "polars>=1.30.0",
     "fastmcp>=2.5.0",
 ]
+
+[project.scripts]
+polars-docs-mcp = "polarsdocsfinder:main"
 
 [tool.setuptools]
 py-modules = ["polarsdocsfinder"]
